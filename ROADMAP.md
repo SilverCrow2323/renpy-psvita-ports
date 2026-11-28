@@ -38,3 +38,8 @@ duplicated, and that Harvest December remains attributed to the external
 
 This validates the directory's local links and ownership boundaries. It does
 not certify Ren'Py compatibility or the runtime state of any listed title.
+
+## Release readiness verification — 2026-11-28
+
+- Workflow evidence: https://github.com/SilverCrow2323/renpy-psvita-ports/actions/runs/46161053572.
+- `directory-contract` passed on `5fa56ac`: the central port catalogue directory contract is valid. This is a hub-structure check, not a VPK or Vita runtime certification. Keep source/license/runtime provenance and per-port package validation as separate acceptance gates.
