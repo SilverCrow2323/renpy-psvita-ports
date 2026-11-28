@@ -39,5 +39,23 @@ class PortDirectoryTests(unittest.TestCase):
                 self.assertIn(term, checklist)
 
 
+
+    def test_available_port_section_lists_each_owned_repository_once(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        start = readme.index("## Available Ren'Py Vita Ports")
+        end = readme.find("\n## ", start + 1)
+        section = readme[start:] if end < 0 else readme[start:end]
+        for repository in PORTS:
+            url = f"https://github.com/SilverCrow2323/{repository}"
+            with self.subTest(repository=repository):
+                self.assertEqual(section.count(url), 1)
+        self.assertNotIn(
+            "https://github.com/SilverCrow2323/Harvest-December-Reharvested-Portable",
+            section,
+        )
+
+    def test_port_directory_has_no_duplicate_repository_slugs(self):
+        self.assertEqual(len(PORTS), len(set(PORTS)))
+
 if __name__ == "__main__":
     unittest.main()
