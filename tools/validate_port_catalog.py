@@ -115,7 +115,7 @@ def validate_readme_directory(readme: str, catalog: dict) -> list[str]:
     end = readme.find("\n## ", start + len(heading))
     section = readme[start:] if end < 0 else readme[start:end]
     actual = re.findall(
-        r"https://github\\.com/SilverCrow2323/([A-Za-z0-9_.-]+)",
+        r"https://github\.com/SilverCrow2323/([A-Za-z0-9_.-]+)",
         section,
     )
     expected = [
