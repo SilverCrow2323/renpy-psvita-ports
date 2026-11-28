@@ -27,3 +27,14 @@ Every status change has a source/build identifier and evidence category; the hub
 
 ## Release target
 Maintain the existing hub as a documentation/catalogue project. The next meaningful version follows completion of the structured catalogue and its validation workflow, not a cosmetic README update.
+
+
+## Additional directory gate — 2026-11-28
+
+The regression suite now verifies that every owned Vita port appears exactly
+once in the README's available-port section, that no repository slug is
+duplicated, and that Harvest December remains attributed to the external
+`takoyaki99` collaboration rather than being presented as an owned port.
+
+This validates the directory's local links and ownership boundaries. It does
+not certify Ren'Py compatibility or the runtime state of any listed title.
