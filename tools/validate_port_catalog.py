@@ -7,6 +7,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -25,7 +26,7 @@ def _https_url(value: object, label: str) -> None:
         not isinstance(value, str)
         or not value
         or value != value.strip()
-        or any(ord(char) < 32 or ord(char) == 127 for char in value)
+        or any(unicodedata.category(char) in {"Cc", "Cf", "Cs"} for char in value)
     ):
         raise CatalogError(f"{label} must be a clean HTTPS URL")
     try:
@@ -44,7 +45,7 @@ def _https_url(value: object, label: str) -> None:
 
 
 def validate_catalog(data: object) -> dict:
-    if not isinstance(data, dict) or data.get("schema_version") != 1:
+    if not isinstance(data, dict) or type(data.get("schema_version")) is not int or data["schema_version"] != 1:
         raise CatalogError("catalog must be an object with schema_version 1")
     runtime = data.get("runtime")
     if not isinstance(runtime, dict) or not isinstance(runtime.get("name"), str):
