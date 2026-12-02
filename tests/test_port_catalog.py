@@ -28,6 +28,20 @@ class PortCatalogTests(unittest.TestCase):
             1,
         )
 
+    def test_schema_version_rejects_boolean_and_non_integer_values(self):
+        for value in (True, False, "1", 1.0, None):
+            data = copy.deepcopy(CATALOG)
+            data["schema_version"] = value
+            with self.subTest(value=value), self.assertRaisesRegex(CatalogError, "schema_version 1"):
+                validate_catalog(data)
+
+    def test_source_urls_reject_unicode_format_controls_and_surrogates(self):
+        for marker in ("\\u202e", "\\u200b", "\\u0085", "\\ud800"):
+            data = copy.deepcopy(CATALOG)
+            data["records"][0]["source_url"] = "https://example.test/" + marker
+            with self.subTest(marker=marker), self.assertRaisesRegex(CatalogError, "clean HTTPS URL"):
+                validate_catalog(data)
+
     def test_title_ids_must_be_unique(self):
         data = copy.deepcopy(CATALOG)
         data["records"][1]["title_id"] = data["records"][0]["title_id"]
