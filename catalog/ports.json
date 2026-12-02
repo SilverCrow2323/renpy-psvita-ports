@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "runtime": {
+    "name": "Ren'Py Vita",
+    "upstream_url": "https://github.com/SonicMastr/renpy-vita",
+    "relationship": "upstream runtime; individual game ports remain separate repositories"
+  },
+  "compatibility_policy": "not-assessed-by-hub",
+  "records": [
+    {
+      "title": "(Don't) Open Your Eyes",
+      "repository": "SilverCrow2323/Don-t-OpenYourVita",
+      "ownership": "owned",
+      "title_id": "RNPYDNOPE",
+      "title_id_source": "sce_sys/param.sfo",
+      "source_url": "https://via01.itch.io/dont-open-your-eyes",
+      "base_game_url": null,
+      "evidence_source": "README.md and checked-in param.sfo",
+      "compatibility_status": "not-assessed-by-hub"
+    },
+    {
+      "title": "Sakura Succubus",
+      "repository": "SilverCrow2323/Sakura-Succubus-Vita",
+      "ownership": "owned",
+      "title_id": "RNPYSS001",
+      "title_id_source": "sce_sys/param.sfo",
+      "source_url": "https://store.steampowered.com/app/1202310/Sakura_Succubus/",
+      "base_game_url": null,
+      "evidence_source": "README.md and checked-in param.sfo",
+      "compatibility_status": "not-assessed-by-hub"
+    },
+    {
+      "title": "Sakura Succubus 2",
+      "repository": "SilverCrow2323/Sakura-Succubus-2-Vita",
+      "ownership": "owned",
+      "title_id": "RNPYSS002",
+      "title_id_source": "sce_sys/param.sfo",
+      "source_url": "https://store.steampowered.com/app/1326000/Sakura_Succubus_2/",
+      "base_game_url": null,
+      "evidence_source": "README.md and checked-in param.sfo",
+      "compatibility_status": "not-assessed-by-hub"
+    },
+    {
+      "title": "Sakura Succubus 3",
+      "repository": "SilverCrow2323/Sakura-Succubus-3-Vita",
+      "ownership": "owned",
+      "title_id": "RNPYSSIII",
+      "title_id_source": "sce_sys/param.sfo",
+      "source_url": "https://store.steampowered.com/app/1406020/Sakura_Succubus_3/",
+      "base_game_url": null,
+      "evidence_source": "README.md and checked-in param.sfo",
+      "compatibility_status": "not-assessed-by-hub"
+    },
+    {
+      "title": "Sakura Succubus 4",
+      "repository": "SilverCrow2323/Sakura-Succubus-4-Vita",
+      "ownership": "owned",
+      "title_id": "RNPYSS004",
+      "title_id_source": "sce_sys/param.sfo",
+      "source_url": "https://store.steampowered.com/app/1466690/Sakura_Succubus_4/",
+      "base_game_url": null,
+      "evidence_source": "README.md and checked-in param.sfo",
+      "compatibility_status": "not-assessed-by-hub"
+    },
+    {
+      "title": "Magical Literary Heroine Natsuki Saves The Literature Club!",
+      "repository": "SilverCrow2323/Magical-Literary-Heroine-Natsuki-Saves-The-Literature-Club-Vita",
+      "ownership": "owned",
+      "title_id": "RNPYDKMGN",
+      "title_id_source": "sce_sys/param.sfo",
+      "source_url": "https://www.mlhnstlc.com/",
+      "base_game_url": "https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/",
+      "evidence_source": "README.md and checked-in param.sfo",
+      "compatibility_status": "not-assessed-by-hub"
+    },
+    {
+      "title": "HIKE BACK",
+      "repository": "SilverCrow2323/HIKE-BACK-Vita",
+      "ownership": "owned",
+      "title_id": "RENPYHIKE",
+      "title_id_source": "sce_sys/param.sfo",
+      "source_url": "https://clowndream.itch.io/hikeback",
+      "base_game_url": null,
+      "evidence_source": "README.md and checked-in param.sfo",
+      "compatibility_status": "not-assessed-by-hub"
+    },
+    {
+      "title": "Harvest December: Reharvested! Portable",
+      "repository": "takoyaki99/Harvest-December-Reharvested-Portable",
+      "ownership": "external-collaboration",
+      "maintainer": "takoyaki99",
+      "title_id": "RNPYHARVD",
+      "title_id_source": "PSVITA Port/sce_sys/param.sfo",
+      "source_url": "https://natirivers.itch.io/harvest-december-remake",
+      "base_game_url": null,
+      "evidence_source": "SilverCrow2323 mirror README.md and checked-in param.sfo",
+      "compatibility_status": "not-assessed-by-hub"
+    }
+  ]
+}
