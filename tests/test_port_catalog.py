@@ -36,7 +36,7 @@ class PortCatalogTests(unittest.TestCase):
                 validate_catalog(data)
 
     def test_source_urls_reject_unicode_format_controls_and_surrogates(self):
-        for marker in ("\\u202e", "\\u200b", "\\u0085", "\\ud800"):
+        for marker in ("\u202e", "\u200b", "\u0085", "\ud800"):
             data = copy.deepcopy(CATALOG)
             data["records"][0]["source_url"] = "https://example.test/" + marker
             with self.subTest(marker=marker), self.assertRaisesRegex(CatalogError, "clean HTTPS URL"):
